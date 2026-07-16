@@ -1,0 +1,97 @@
+/* ============================================================
+   تنسيق مخصص لمبدّل اللغة (GTranslate Float Switcher)
+   انسخ هذا الكود كاملاً في حقل "CSS المخصص" في إعدادات الإضافة
+   ============================================================ */
+
+/* ---------- الزر الرئيسي ---------- */
+.gt_float_switcher {
+    font-family: "Tajawal", "Cairo", "Segoe UI", Tahoma, sans-serif !important;
+    font-size: 15px !important;
+    background: linear-gradient(135deg, #1e3c72 0%, #2a5298 100%) !important;
+    color: #ffffff !important;
+    border-radius: 50px !important;
+    box-shadow: 0 4px 15px rgba(30, 60, 114, 0.35) !important;
+    overflow: hidden !important;
+    transition: all 0.3s ease !important;
+}
+
+.gt_float_switcher:hover {
+    box-shadow: 0 6px 22px rgba(30, 60, 114, 0.5) !important;
+    transform: translateY(-2px);
+}
+
+/* ---------- اللغة الحالية المعروضة ---------- */
+.gt_float_switcher .gt-selected {
+    background: transparent !important;
+    border-radius: 50px !important;
+}
+
+.gt_float_switcher .gt-selected .gt-current-lang {
+    color: #ffffff !important;
+    font-weight: 700 !important;
+    padding: 10px 16px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+}
+
+/* سهم الفتح */
+.gt_float_switcher .gt-selected .gt-current-lang span.gt_float_switcher-arrow {
+    filter: brightness(0) invert(1);
+    transition: transform 0.3s ease;
+}
+
+/* ---------- أعلام اللغات ---------- */
+.gt_float_switcher img {
+    width: 24px !important;
+    height: 24px !important;
+    border-radius: 50% !important;
+    object-fit: cover !important;
+    box-shadow: 0 1px 4px rgba(0, 0, 0, 0.25) !important;
+    vertical-align: middle !important;
+}
+
+/* ---------- القائمة المنسدلة ---------- */
+.gt_float_switcher .gt_options {
+    background: #ffffff !important;
+    border-radius: 14px !important;
+    margin-top: 6px !important;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.18) !important;
+    overflow: hidden !important;
+}
+
+.gt_float_switcher .gt_options a {
+    color: #2c3e50 !important;
+    font-weight: 500 !important;
+    padding: 10px 16px !important;
+    display: flex !important;
+    align-items: center !important;
+    gap: 8px !important;
+    transition: background 0.25s ease, padding-right 0.25s ease !important;
+}
+
+.gt_float_switcher .gt_options a:hover {
+    background: #eef4ff !important;
+    color: #1e3c72 !important;
+    padding-right: 22px !important;
+}
+
+/* اللغة النشطة داخل القائمة */
+.gt_float_switcher .gt_options a.gt-current {
+    background: #1e3c72 !important;
+    color: #ffffff !important;
+}
+
+/* ---------- تجاوب مع الجوال ---------- */
+@media (max-width: 768px) {
+    .gt_float_switcher {
+        font-size: 13px !important;
+    }
+    .gt_float_switcher img {
+        width: 20px !important;
+        height: 20px !important;
+    }
+    .gt_float_switcher .gt-selected .gt-current-lang {
+        padding: 8px 12px !important;
+    }
+}
